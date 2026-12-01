@@ -542,9 +542,9 @@ checksum = "550a2b930b62486a393c52d5c3b84bff264b28aa437ed64694d31e93b1757af7"
 
 [[package]]
 name = "zebkit"
-version = "0.4.0"
+version = "0.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ddbf267d92d1b50d33c0ceaedb4a0704d84a55b62d2b868c7882619bc0effd74"
+checksum = "917318bf3571abe8a1a56ea0c0757a5b72a20e69f7e4e29df9989b9fc4e0515d"
 dependencies = [
  "zebkit-rs",
 ]
@@ -557,9 +557,9 @@ checksum = "8db248f9f525d4c9058254b0e021f6d19ee69f346aba05d7b10307bf85f2aa86"
 
 [[package]]
 name = "zebkit-rs"
-version = "0.4.0"
+version = "0.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6072d3e3f0812214f63083f91128d4f169f3b671df6b5d556c470c0d3f5c4279"
+checksum = "ae9b600e1df9c1ba86701b01080629f7ffef22a71133ad9f9e4c17706013d4f9"
 
 [[package]]
 name = "zlib-rs"
