@@ -551,9 +551,9 @@ dependencies = [
 
 [[package]]
 name = "zebkit-build"
-version = "0.4.0"
+version = "0.8.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8db248f9f525d4c9058254b0e021f6d19ee69f346aba05d7b10307bf85f2aa86"
+checksum = "c73cd58283437577e34a5892f403b83bbaeebedb0ffe88d0da858ba141711363"
 
 [[package]]
 name = "zebkit-rs"
